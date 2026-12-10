@@ -31,7 +31,7 @@
 </p>
 
 <p>
-  <sub>Earlier: <a href="https://github.com/wermisek/Watchiru">Watchiru</a> · <a href="https://github.com/wermisek/HelpDeskFlutter">HelpDeskFlutter</a> · <a href="https://github.com/wermisek/StocksPredictor">StocksPredictor</a>. Source for most recent work is private — the live links are the best way to see it.</sub>
+  <sub>Earlier: <a href="https://github.com/wermisek/Watchiru">Watchiru</a> · <a href="https://github.com/wermisek/StocksPredictor">StocksPredictor</a>. Source for most recent work is private — the live links are the best way to see it.</sub>
 </p>
 
 <p>
