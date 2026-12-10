@@ -11,10 +11,6 @@
 </p>
 
 <p>
-  <a href="https://gridtv.wermis.space"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w1-gridtv.svg"><img src="assets/dark/w1-gridtv.svg" width="100%" alt="GridTV — F1 pit-wall app: live sessions, race calendar, standings and lap-by-lap replays"></picture></a>
-</p>
-
-<p>
   <a href="https://szalonychampions.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w2-championsy.svg"><img src="assets/dark/w2-championsy.svg" width="100%" alt="Championsy — watchparty hub for VCT Champions Shanghai 2026"></picture></a>
 </p>
 
