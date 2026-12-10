@@ -15,11 +15,11 @@
 </p>
 
 <p>
-  <a href="https://jtv.wermis.space"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w3-jtv.svg"><img src="assets/dark/w3-jtv.svg" width="100%" alt="JustTrackVal — minimal Valorant stats tracker"></picture></a>
+  <a href="https://jtv.wermis.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w3-jtv.svg"><img src="assets/dark/w3-jtv.svg" width="100%" alt="JustTrackVal — minimal Valorant stats tracker"></picture></a>
 </p>
 
 <p>
-  <a href="https://polecajkiszalony.wermis.space"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w4-polecajki.svg"><img src="assets/dark/w4-polecajki.svg" width="100%" alt="Polecajki — gaming gear picks filtered by budget and grip"></picture></a>
+  <a href="https://polecajkiszalony.wermis.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w4-polecajki.svg"><img src="assets/dark/w4-polecajki.svg" width="100%" alt="Polecajki — gaming gear picks filtered by budget and grip"></picture></a>
 </p>
 
 <p>
