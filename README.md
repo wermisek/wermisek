@@ -11,6 +11,10 @@
 </p>
 
 <p>
+  <a href="https://smolsend.wermis.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w1-smolsend.svg"><img src="assets/dark/w1-smolsend.svg" width="100%" alt="smolsend — open source desktop app that shrinks files to fit Discord or WhatsApp"></picture></a>
+</p>
+
+<p>
   <a href="https://jtv.wermis.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/w3-jtv.svg"><img src="assets/dark/w3-jtv.svg" width="100%" alt="JustTrackVal — minimal Valorant stats tracker"></picture></a>
 </p>
 
@@ -27,7 +31,7 @@
 </p>
 
 <p>
-  <sub>Source for this work is private; the live links are the best way to see it. More projects at <a href="https://wermis.dev">wermis.dev</a>.</sub>
+  <sub>The code for smolsend is <a href="https://github.com/wermisek/smolsend">here on GitHub</a>. The rest is private, so the live links are the best way to see it. More projects at <a href="https://wermis.dev">wermis.dev</a>.</sub>
 </p>
 
 <p>
