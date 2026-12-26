@@ -7,5 +7,5 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <text x="0" y="40" class="mo fg" font-size="19">Selected work</text>
-<text x="1200" y="40" class="mo mu" font-size="19" text-anchor="end">04</text>
+<text x="1200" y="40" class="mo mu" font-size="19" text-anchor="end">05</text>
 <path d="M0 63.5H1200" stroke="var(--line)"/></svg>
