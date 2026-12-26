@@ -2,12 +2,9 @@
 .sf{font-family:Serif,Georgia,serif;font-weight:400}
 .mo{font-family:Mono,ui-monospace,monospace;font-weight:400}
 .fg{fill:var(--fg)}.mu{fill:var(--mute)}.fa{fill:var(--faint)}
-.up{animation:up .9s cubic-bezier(.16,1,.3,1) both}
-@keyframes up{from{opacity:0;transform:translateY(10px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<text x="0" y="26" class="mo mu up" font-size="20">wermisek <tspan class="fa">/</tspan> full-stack developer <tspan class="fa">/</tspan> poland</text>
-<text x="-6" y="170" class="sf fg up" font-size="112" letter-spacing="-2.5" style="animation-delay:0.15s">I build fast,</text>
-<text x="-6" y="282" class="sf mu up" font-size="112" letter-spacing="-2.5" style="animation-delay:0.3s">focused web products.</text>
-<text x="0" y="352" class="mo mu up" font-size="22" style="animation-delay:0.5s">Few features, done well. Next.js, TypeScript and Supabase, shipped daily.</text>
+<text x="0" y="26" class="mo mu" font-size="20">wiktor <tspan class="fa">/</tspan> full-stack developer <tspan class="fa">/</tspan> poland</text>
+<text x="-6" y="170" class="sf fg" font-size="112" letter-spacing="-2.5">I build fast,</text>
+<text x="-6" y="282" class="sf mu" font-size="112" letter-spacing="-2.5">focused web products.</text>
+<text x="0" y="352" class="mo mu" font-size="22">Few features, done well. Next.js, TypeScript and Supabase, shipped daily.</text>
 <path d="M0 399.5H1200" stroke="var(--line)"/></svg>
